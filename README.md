@@ -3,7 +3,6 @@
 A stunning, modern Pokedex application built with **Next.js 16**, **Tailwind CSS**, and **TypeScript**. This project fetches data from the [PokéAPI](https://pokeapi.co/) to provide a seamless and beautiful experience for exploring Pokémon.
 
 ![Project Preview](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png)
-_(Note: Replace this link with an actual screenshot of your app after pushing)_
 
 ## 🚀 Features
 
